@@ -22,6 +22,8 @@ Requires internet access to `*.open-meteo.com` for live data. Without it, the ap
 ```bash
 python -m unittest discover -s tests -v        # no network needed (HTTP is mocked)
 ```
+## Live Demo
+https://disasterai-complete.streamlit.app/
 
 ## Deploy (Streamlit Community Cloud)
 Push this folder to a **new branch or repo**, point the app at `app.py`. `requirements.txt` pins `streamlit<1.50`.
